@@ -31,4 +31,4 @@ Añade capturas propias de las interacciones:
 - `for...of` acumula las duraciones en `minutosTotales`. Las funciones de agenda reciben parámetros y devuelven valores; los manejadores de eventos realizan acciones sin necesitar un valor de retorno.
 - `let` y `const` tienen ámbito de bloque, mientras que `var` tiene ámbito de función. `null` representa ausencia intencionada y `undefined` un valor no definido.
 
-**Reflexión propia:** [explica con tus palabras cómo la regla de solapamiento evita una agenda incompatible.]
+**Reflexión:** Al construir la agenda entendí que dos conciertos se solapan cuando uno empieza antes de que termine el otro y, a la vez, el segundo empieza antes de que termine el primero. Por eso el concierto 2 se rechaza al intentar añadirlo junto al 1, mientras que el 3 sí cabe porque empieza después de que termina el 1. La comprobación también permite que un concierto empiece justo cuando termina otro, ya que no comparten minutos. Así la agenda evita horarios incompatibles sin impedir conciertos consecutivos.
