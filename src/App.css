@@ -5,14 +5,97 @@
   text-align: center;
 }
 
+.agenda {
+  width: min(900px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 1.5rem 0 3rem;
+  text-align: left;
+}
+
+.agenda > section + section {
+  margin-top: 2.5rem;
+}
+
+.agenda h2 {
+  margin-bottom: 1rem;
+}
+
+.filtros,
+.formulario {
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.filtros label,
+.formulario label {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.filtros input,
+.filtros select,
+.formulario input {
+  min-width: 190px;
+  padding: 0.55rem;
+  font: inherit;
+}
+
+.formulario {
+  align-items: end;
+}
+
 .card {
   border: 1px solid #ccc;
   border-radius: 8px;
   padding: 1rem;
-  max-width: 320px;
-  margin: 1rem auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
 }
 
-.card button {
+.lista-conciertos {
+  display: grid;
+  gap: 0.75rem;
+  list-style: none;
+  margin: 1rem 0;
+  padding: 0;
+}
+
+.card h3 {
+  margin: 0 0 0.25rem;
+  color: var(--text-h);
+}
+
+.card p {
+  text-transform: capitalize;
+}
+
+.card button,
+.formulario button {
   cursor: pointer;
+  padding: 0.55rem 0.8rem;
+}
+
+.contador,
+.mensaje,
+.total {
+  margin-top: 1rem;
+}
+
+.mensaje {
+  font-weight: 600;
+}
+
+@media (max-width: 540px) {
+  .card {
+    align-items: flex-start;
+  }
+
+  .formulario {
+    align-items: stretch;
+    flex-direction: column;
+  }
 }
